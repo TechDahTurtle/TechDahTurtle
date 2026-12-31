@@ -4,7 +4,7 @@
 <!-- project-stats:start -->
 ## Project stats
 
-**Last 14 days** · 2 of 7 projects viewed (3 views) · 7 cloned (42 clones)
+**Last 14 days** · 2 of 7 projects viewed (3 views) · 7 cloned (39 clones)
 
 **Current forks** · 2 projects with forks (2 forks)
 
